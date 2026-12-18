@@ -32,6 +32,7 @@ LISTA_PRESENTACIONES_FRIGOSA = [
     "FPC MEMBRANA 7mm - 10 mm",
     "FPC PANZA 8 mm - 14 mm",
     "FPC MEMBRANA 8 mm - 14 mm",
+    "FPC MEMBRANA 5 mm - 6 mm",
     "DESHILACHADO",
     "DESHILACHADO F2",
     "FPC 10mm - 14 mm",
